@@ -1,9 +1,9 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "series": 2,
- "url": "EduNest_update_1.0.zip",
- "sha256": "8dfac3a692a7c2e05b055c49b0cd800dc79b9e87a40302b6b01c0191d4cff87b",
- "size": 9307198,
+ "url": "EduNest_update_1.1.zip",
+ "sha256": "3116f7bd76dcf4c9bce25755c00e47ccf4e63fca7272acc9340d9e288c079392",
+ "size": 9307688,
  "notes": "",
- "sig": "VdrJNyOdsEMgukbRN3iTYy2P9w9hGiBrMo3D0dymyZB4sJoYG3sD9yufl2lKeQEpGEJSPg3Z1YCcGRvYuYEzAg"
+ "sig": "nYMA5BbCDtdvPUEH8gzg9jDp2NUyOTTcOuJIBTCTrbQSjQhfElRPSolzeLbHIwuSm7X8YBEDVm2YfWWtnAHdCA"
 }
